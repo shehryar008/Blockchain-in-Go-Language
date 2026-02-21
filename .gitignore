@@ -8,5 +8,5 @@ frontend/node_modules/
 .DS_Store
 Thumbs.db
 
-# Build folders
+# Build folderss
 frontend/build/
